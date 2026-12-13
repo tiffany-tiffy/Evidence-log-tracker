@@ -1,0 +1,55 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #1a1025;
+  color: #e9defa;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 { color: #ff8a5b; margin-bottom: 0; }
+.subtitle { color: #b8f2e6; margin-top: 4px; }
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #2a1d3a;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e9defa;
+  background: #1a1025;
+  color: #e9defa;
+  font-family: inherit;
+}
+
+#searchBox { width: 100%; box-sizing: border-box; }
+
+button {
+  background: #ff8a5b;
+  color: #1a1025;
+  font-weight: 600;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { background: #b8f2e6; }
+
+table { width: 100%; margin-top: 15px; border-collapse: collapse; }
+th { background: #e9defa; color: #1a1025; }
+th, td { padding: 10px; text-align: left; }
+td { border-bottom: 1px solid #3a2b4f; }
+tr:hover td { background: #2a1d3a; }
+
+@media (max-width: 600px) {
+  table { font-size: 12px; }
+  input, select, button { width: 100%; box-sizing: border-box; }
+}

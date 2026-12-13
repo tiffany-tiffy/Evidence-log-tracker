@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evidence Log Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon-v6.svg">
+</head>
+<body>
+  <h1>Evidence Log Tracker</h1>
+
+  <div class="form">
+    <input id="evidenceId" placeholder="Evidence ID">
+    <input id="description" placeholder="Description">
+    <input id="collectedBy" placeholder="Collected by">
+    <input id="date" type="date">
+    <select id="status">
+      <option>Collected</option>
+      <option>In Lab</option>
+      <option>Analysed</option>
+      <option>Returned</option>
+    </select>
+    <button id="addBtn">Add Evidence</button>
+  </div>
+
+  <input id="searchBox" placeholder="Search by ID">
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th><th>Description</th><th>Collected By</th>
+        <th>Date</th><th>Status</th><th>Delete</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
