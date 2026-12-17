@@ -1,0 +1,18 @@
+# Render Blueprint: deploys the Express API from the /server folder
+services:
+  - type: web
+    name: evidence-log-tracker-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: https://tiffany-tiffy.github.io
