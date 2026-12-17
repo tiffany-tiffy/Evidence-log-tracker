@@ -1,0 +1,3 @@
+body { background: #f3f5f9; }
+.login-box { max-width: 420px; margin-top: 80px; }
+details summary { cursor: pointer; }
